@@ -135,7 +135,7 @@ python test.py \
 
 ## 🐬 Acknowledgement
 
-We thank the authors of public datasets (e.g., BUSI, TN3K, CVC-ClinicDB, MoNuSeg) for making their data publicly available.
+We thank the authors of public datasets (e.g., BUSI, TN3K, CVC-ClinicDB, MoNuSeg) for making their data publicly available. We also thank the authors of MedNeXt [Download](https://github.com/MIC-DKFZ/MedNeXt) for their open-source code.
 
 ## 🐬 IAAx Dataset Download
 
