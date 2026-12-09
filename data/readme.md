@@ -14,3 +14,5 @@ data/
 └── test/
     ├── images/
     └── masks/
+
+**Note:** Please ensure that the filenames of the data and labels are consistent.
